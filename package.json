@@ -1,0 +1,16 @@
+{
+  "name": "next-detached-flush-epipe-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack --port 3999",
+    "repro": "node scripts/repro.mjs",
+    "repro:fixed": "FIX_NEXT_STDIO_ISSUE=1 node scripts/repro.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.19",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  }
+}
